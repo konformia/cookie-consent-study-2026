@@ -1,0 +1,14 @@
+study,date,measure,count,denominator,share_percent,source
+Cookie study December 2026,2026-12-09,Websites loading analytics or advertising before consent,624,1669,37,https://konformia.at/en/cookie-study-december
+Cookie study December 2026,2026-12-09,Websites loading Google Fonts before consent,683,1669,41,https://konformia.at/en/cookie-study-december
+Cookie study December 2026,2026-12-09,Banners with accept button but no reject option on the first layer,273,685,40,https://konformia.at/en/cookie-study-december
+Cookie study November 2026,2026-11-23,Websites loading analytics or advertising before consent,483,876,55,https://konformia.at/en/cookie-study
+Cookie study November 2026,2026-11-23,Websites loading Google Fonts before consent,497,876,57,https://konformia.at/en/cookie-study
+Cookie study November 2026,2026-11-24,Banners with accept button but no reject option on the first layer,178,414,43,https://konformia.at/en/cookie-study
+Cookie study November 2026,2026-11-23,Domains without DMARC or with p=none,530,876,60,https://konformia.at/en/cookie-study
+Email and website security study,2026-12-04,Mail-receiving domains enforcing DMARC (quarantine or reject),343,921,37.2,https://konformia.at/en/email-security-study
+Email and website security study,2026-12-04,Domains with p=none and no rua report address,194,759,25.6,https://konformia.at/en/email-security-study
+Email and website security study,2026-12-04,Google Workspace or Microsoft 365 domains only monitoring with p=none,199,446,44.6,https://konformia.at/en/email-security-study
+Email and website security study,2026-12-04,Domains whose SPF record needs 8 to 10 DNS lookups,120,873,13.7,https://konformia.at/en/email-security-study
+Email and website security study,2026-12-04,Domains still accepting TLS 1.0 or TLS 1.1,203,943,21.5,https://konformia.at/en/email-security-study
+Email and website security study,2026-12-04,Domains sending no HSTS header,436,943,46.2,https://konformia.at/en/email-security-study
