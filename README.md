@@ -2,7 +2,7 @@
 
 Cookie consent study 2026 by [konformia.at](https://konformia.at/en): on 9 December 2026, 624 of 1,669 websites in 14 EU countries (37 %) loaded analytics or advertising services before anyone answered the cookie banner, from 12 % in Germany to 59 % in Poland. This repository holds the aggregated numbers as CSV and a small script to check your own website.
 
-[Check your own website for free](https://konformia.at/en)
+[One-page fact sheet (PDF)](cookie-consent-study-2026.pdf) · [Check your own website for free](https://konformia.at/en)
 
 ## Headline numbers
 
