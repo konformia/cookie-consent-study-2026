@@ -2,7 +2,7 @@
 
 Cookie consent study 2026 by [konformia.at](https://konformia.at/en): on 9 December 2026, 624 of 1,669 websites in 14 EU countries (37 %) loaded analytics or advertising services before anyone answered the cookie banner, from 12 % in Germany to 59 % in Poland. This repository holds the aggregated numbers as CSV and a small script to check your own website.
 
-[One-page fact sheet (PDF)](cookie-consent-study-2026.pdf) · [Check your own website for free](https://konformia.at/en)
+[One-page fact sheet, December (PDF)](cookie-consent-study-2026.pdf) · [One-page fact sheet, November (PDF)](cookie-study-november-2026.pdf) · [Check your own website for free](https://konformia.at/en)
 
 ## Headline numbers
 
@@ -12,6 +12,7 @@ Cookie consent study 2026 by [konformia.at](https://konformia.at/en): on 9 Decem
 | Google Fonts before consent | 41 % (683 of 1,669 websites) | 9 Dec 2026 |
 | Banner with accept but no reject on the first layer | 40 % (273 of 685 banners) | 9 Dec 2026 |
 | Mail-receiving domains enforcing DMARC | 37.2 % (343 of 921 domains) | 4 Dec 2026 |
+| Mail-receiving domains with MTA-STS in enforce mode | 0.4 % (4 of 921 domains) | 29 Dec 2026 |
 | Domains still accepting TLS 1.0 or 1.1 | 21.5 % (203 of 943 domains) | 4 Dec 2026 |
 | Domains sending no HSTS header | 46.2 % (436 of 943 domains) | 4 Dec 2026 |
 
@@ -54,6 +55,8 @@ node scripts/check-consent.mjs https://your-site.example
 ```
 
 Two empty lists are what you want. The regex is a starting point, not a tracker database; banners in an iframe or with "Reject" behind "Settings" need a look by hand. The free [cookie checker](https://konformia.at/en/guides/cookie-check) runs the full check, including the reject click, for any website.
+
+Other studies: [Email security study 2026](https://konformia.github.io/email-security-study-2026/), [Global Privacy Control study 2026](https://konformia.github.io/gpc-study-2026/).
 
 ## How to cite
 

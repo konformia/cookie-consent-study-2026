@@ -12,3 +12,6 @@ Email and website security study,2026-12-04,Google Workspace or Microsoft 365 do
 Email and website security study,2026-12-04,Domains whose SPF record needs 8 to 10 DNS lookups,120,873,13.7,https://konformia.at/en/email-security-study
 Email and website security study,2026-12-04,Domains still accepting TLS 1.0 or TLS 1.1,203,943,21.5,https://konformia.at/en/email-security-study
 Email and website security study,2026-12-04,Domains sending no HSTS header,436,943,46.2,https://konformia.at/en/email-security-study
+Email and website security study,2026-12-29,Domains announcing MTA-STS,13,921,1.4,https://konformia.at/en/email-security-study
+Email and website security study,2026-12-29,Domains with MTA-STS in enforce mode,4,921,0.4,https://konformia.at/en/email-security-study
+Email and website security study,2026-12-29,Domains publishing TLS-RPT,24,921,2.6,https://konformia.at/en/email-security-study
